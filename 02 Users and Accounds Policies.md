@@ -1,10 +1,12 @@
 ## Adding user Sysadmin
-![[05.png]]
+![Adding user Sysadmin](Assets/05.png)
+
 For sysadmin account I generated strong password using upper and lower cases, symbols and numbers. 
 	Username: `sysadmin`
 	Password: `B509Lxcn%X2q#7`
 ## Locking Root
-![[06.png]]
+![Locking Root](Assets/06.png)
+
 ```bash
 # Just a command to lock root, so no one can login as root. We also will need to lock logning in as root in SSH
 sudo passwd -l root
@@ -14,10 +16,12 @@ sudo passwd -l root
 ```bash
 sudo cat /etc/security/pwquality.conf
 ```
-![[07.png]]
+![Increasing password quality](Assets/07.png)
+
 So these rules will apply for all passwords in our Linux machine. 
 ## Account lockout
-![[08.png]]
+![Account lockout](Assets/08.png)
+
 ```bash
 sudo authselect select sssd with-faillock --force
 sudo vi /etc/security/faillock.conf
@@ -31,7 +35,8 @@ sudo vi /etc/security/faillock.conf
 sudo chage -l sysadmin <- Дефолтные параметры
 sudo chage -M 90 -m 7 -W 14 sysadmin
 ```
-![[Pasted image 20261218195816.png]]
+![Password aging](Assets/10.png)
+
 ```bash
 # Изменение правиль пароля системно для всех юзеров
 sudo vi /etc/login.defs
@@ -45,7 +50,8 @@ sudo vi /etc/login.defs
 sudo vi /etc/pam.d/su
 #Убрать коммент на auth | required | pam_wheel.so use_uid
 ```
-![[09.png]]
+![SU command restriction](Assets/09.png)
+
 ## Banners when loging in
 ```bash
 sudo vi /etc/issue.net # <- SSH login banner
