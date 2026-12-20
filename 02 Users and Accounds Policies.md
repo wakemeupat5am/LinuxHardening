@@ -3,7 +3,7 @@
 
 For sysadmin account I generated strong password using upper and lower cases, symbols and numbers. 
 	Username: `sysadmin`
-	Password: `B509Lxcn%X2q#7`
+	Password: `<STRONG_PASSWORD>`
 ## Locking Root
 ![Locking Root](Assets/06.png)
 
