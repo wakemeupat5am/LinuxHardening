@@ -13,12 +13,13 @@ sudo firewall-cmd --get-default-zone
 sudo firewall-cmd --get-active-zones
 sudo firewall-cmd --get-zones
 ```
-![[17.png]]
+![Photo](Assets/17.png)
 ## Changing zone
 ```bash
 sudo firewall-cmd --zone=internal --change-interface=enp0s1
 ```
-![[18.png]]
+![Photo](Assets/18.png)
+
 
 | Зона     | Уровень доверия | Назначение                                         |
 | -------- | --------------- | -------------------------------------------------- |
@@ -40,7 +41,8 @@ sudo firewall-cmd --permanent --remove-service=dhcpv6-client
 # Ставим http
 sudo firewall-cmd --permanent --add-service=http
 ```
-![[19.png]]
+![Photo](Assets/19.png)
+
 - Без флага `--permanent` правило действует только в **runtime** (до перезагрузки).
 - С флагом `--permanent` правило сохраняется на диск, но **не вступает в силу**, пока вы не перезагрузите конфигурацию. 
 ```bash
