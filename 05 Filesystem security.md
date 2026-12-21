@@ -2,7 +2,8 @@
 ```bash
 sudo vi /etc/fstab
 ```
-![[20.png]]
+![Photo](Assets/20.png)
+
 ```bash
 # Reload daemons
 sudo systemctl daemon-reload
@@ -24,7 +25,8 @@ sudo find / -xdev -type f -perm -0002
 # Файлы без владельцев
 sudo find / -xdev -nouser
 ```
-![[21.png]]
+![Photo](Assets/21.png)
+
 ```bash
 # gshadow и shadow должны быть максимально закрытыми
 # passwd и group доступны для чтения всем
@@ -41,7 +43,8 @@ chattr +i /etc/passwd /etc/shadow /etc/group
 
 # Теперь никто не может добавлять пользователя
 ```
-![[22.png]]
+![Photo](Assets/22.png)
+
 ## Disabling logs deletion
 ```bash
 # +Append only
