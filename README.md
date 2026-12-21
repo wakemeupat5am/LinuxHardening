@@ -28,6 +28,7 @@ Four stages, going from basic to slightly more network-facing:
 | 02 | `02 Users and Accounds Policies.md` | Dedicated `sysadmin`, locking root, password policy, `faillock`, password aging, restricting `su` |
 | 03 | `03 SSH Hardening.md` | Keys instead of passwords, no root login, separate config file, crypto policy without SHA1 |
 | 04 | `04 Firewalld.md` | Zones, default zone, allowed services, logging denied packets |
+| 05 | `05 Filesystem security.md` | Disabling execution from /tmp, Freezing /etc/passwd, /etc/shadow and /etc/group |
 
 Each stage is not just commands. It has:
 - what I'm doing and why;
