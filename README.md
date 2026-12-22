@@ -46,7 +46,7 @@ Each stage is not just commands. It has:
 
 ## How to use
 
-Go through them in order, 01 to 04. After each stage, reboot or
+Go through them in order, 01 to 06. After each stage, reboot or
 restart the relevant service and make sure the host didn't fall off.
 Especially after the SSH stage: keep a second session open while you
 verify the new config works.
