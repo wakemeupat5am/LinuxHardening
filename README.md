@@ -29,6 +29,7 @@ Four stages, going from basic to slightly more network-facing:
 | 03 | `03 SSH Hardening.md` | Keys instead of passwords, no root login, separate config file, crypto policy without SHA1 |
 | 04 | `04 Firewalld.md` | Zones, default zone, allowed services, logging denied packets |
 | 05 | `05 Filesystem security.md` | Disabling execution from /tmp, Freezing /etc/passwd, /etc/shadow and /etc/group |
+| 06 | `06 Apache and a bit of SELinux.md` | Installing and configuring Apache. And adding ssl module with self signed certificate |
 
 Each stage is not just commands. It has:
 - what I'm doing and why;
@@ -38,9 +39,10 @@ Each stage is not just commands. It has:
 
 ## Requirements
 
-- AlmaLinux 9 (built in a VM, 2 vCPU / 2 GB RAM is enough)
+- AlmaLinux 9 or 10(I use 10) (built in a VM, 2 vCPU / 2 GB RAM is enough)
+- But I gave it only 512mb of RAM and everything worked perfectly
 - Isolated network — this is a learning lab, not production
-- SSH on a non-standard port (stage 03 uses 2222)
+- SSH on a non-standard port because of VirtualBox port forwarding from 22 to 2222
 
 ## How to use
 
