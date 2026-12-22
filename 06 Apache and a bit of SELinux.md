@@ -12,7 +12,8 @@ vi /etc/sysconfig/selinux
 # Проверить метки у объектов
 ls -Z
 ```
-![[23.png]]
+![Photo](Assets/23.png)
+
 ## Installing Apache
 ```bash
 # Для Apache нужен пользователь Apache и он сам её создает, но так как мы вчера отключали запись в /etc/passwd юзер не создастся
@@ -28,7 +29,8 @@ sudo systemctl enable httpd
 
 chattr +i /etc/passwd /etc/shadow /etc/group
 ```
-![[24.png]]
+![Photo](Assets/24.png)
+
 ## Apache secure configuration
 ```bash
 sudo dnf install mod_ssl -y
@@ -38,7 +40,7 @@ vi /etc/httpd/conf/httpd.conf
 # Свой конф файл
 vi /etc/httpd/conf.d/security.conf
 ```
-![[25.png]]
+![Photo](Assets/25.png)
 
 | Настройка             | Описание                                       |
 | --------------------- | ---------------------------------------------- |
@@ -56,7 +58,8 @@ sudo firewall-cmd --permanent --add-service=https
 
 sudo firewall-cmd --reload
 ```
-![[26.png]]
+![Photo](Assets/26.png)
+
 ```bash
 vi /etc/httpd/conf/httpd.conf
 
@@ -106,8 +109,10 @@ sudo openssl req -x509 -nodes -days 365 \
 -out /etc/httpd/ssl/apache.crt \
 -config /etc/httpd/ssl/openssl.cnf
 ```
-![[27.png]]
-![[28.png]]
+![Photo](Assets/27.png)
+
+![Photo](Assets/28.png)
+
 ```bash
 # Контрольная проверка сертификата
 ls -l /etc/httpd/ssl
@@ -116,7 +121,8 @@ sudo apachectl configtest
 sudo systemctl restart httpd
 sudo systemctl status httpd
 ```
-![[29.png]]
+![Photo](Assets/29.png)
+
 ## Test index.html file
 ```bash
 cd /var/www/html
@@ -124,4 +130,4 @@ cd /var/www/html
 vi index.html
 # <p>It works!</p>
 ```
-![[30.png]]
+![Photo](Assets/30.png)
