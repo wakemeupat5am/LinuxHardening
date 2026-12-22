@@ -31,12 +31,6 @@ Four stages, going from basic to slightly more network-facing:
 | 05 | `05 Filesystem security.md` | Disabling execution from /tmp, Freezing /etc/passwd, /etc/shadow and /etc/group |
 | 06 | `06 Apache and a bit of SELinux.md` | Installing and configuring Apache. And adding ssl module with self signed certificate |
 
-Each stage is not just commands. It has:
-- what I'm doing and why;
-- which commands I run;
-- how I verify it applied;
-- what to look at if something went wrong.
-
 ## Requirements
 
 - AlmaLinux 9 or 10(I use 10) (built in a VM, 2 vCPU / 2 GB RAM is enough)
